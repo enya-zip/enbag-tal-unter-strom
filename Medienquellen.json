@@ -1,0 +1,47 @@
+{
+  "gesichert": [
+    {
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/ea21a5bf-2a6c-48a7-9234-54abe5153b0a.jpg",
+      "sources": [
+        "app/public/index.html",
+        "app/src/app-meta.json"
+      ],
+      "archivdatei": "app/public/export-medien/0372fff46ffa-ea21a5bf-2a6c-48a7-9234-54abe5153b0a.jpg",
+      "spielpfad": "/export-medien/0372fff46ffa-ea21a5bf-2a6c-48a7-9234-54abe5153b0a.jpg"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134556_fc2cbef5-a98f-4476-8ab0-21c6ab535376.png",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/e19cbffa35a6-hf_20261101_134556_fc2cbef5-a98f-4476-8ab0-21c6ab535376.png",
+      "spielpfad": "/export-medien/e19cbffa35a6-hf_20261101_134556_fc2cbef5-a98f-4476-8ab0-21c6ab535376.png"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134626_decd4140-c365-4b93-a027-e0be0404dea0.m4a",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/04b171fd5271-hf_20261101_134626_decd4140-c365-4b93-a027-e0be0404dea0.m4a",
+      "spielpfad": "/export-medien/04b171fd5271-hf_20261101_134626_decd4140-c365-4b93-a027-e0be0404dea0.m4a"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_134633_b4c0b945-c201-48f6-9dc8-1a727eb5d545.mp3",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/5e3df8bfea1f-hf_20261101_134633_b4c0b945-c201-48f6-9dc8-1a727eb5d545.mp3",
+      "spielpfad": "/export-medien/5e3df8bfea1f-hf_20261101_134633_b4c0b945-c201-48f6-9dc8-1a727eb5d545.mp3"
+    },
+    {
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3JjDpOAFtnbtpW0lE7YJ0GDDCcc/hf_20261101_141357_694f8d48-6139-4d3b-9370-81c302b73c7a.png",
+      "sources": [
+        "design/media-sources.json"
+      ],
+      "archivdatei": "app/public/export-medien/7e74dc8ba4de-hf_20261101_141357_694f8d48-6139-4d3b-9370-81c302b73c7a.png",
+      "spielpfad": "/export-medien/7e74dc8ba4de-hf_20261101_141357_694f8d48-6139-4d3b-9370-81c302b73c7a.png"
+    }
+  ],
+  "vorhandene_ersatzdateien": [],
+  "nicht_verfuegbar": []
+}

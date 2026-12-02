@@ -1,0 +1,1 @@
+Production deploy succeeded, but anonymous Chromium access redirects to Higgsfield sign-in. No public gameplay or production score persistence test could be completed. Local screenshots and two played rounds use a simulated server; pure rules passed all 24 missions. Public access remains unresolved.

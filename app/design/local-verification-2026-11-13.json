@@ -1,0 +1,24 @@
+{
+  "testedAt": "2026-11-13T13:41:19.934Z",
+  "testScope": "Local UI with simulated authoritative WebSocket, no public backend verification",
+  "errors": [],
+  "first": {
+    "phase": "won",
+    "score": 2656,
+    "day": 2,
+    "water": 4
+  },
+  "second": {
+    "phase": "won",
+    "score": 2736,
+    "day": 2,
+    "water": 4
+  },
+  "trainingTouch": true,
+  "bounds": {
+    "w": 320,
+    "sw": 320,
+    "h": 568,
+    "sh": 568
+  }
+}
